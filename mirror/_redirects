@@ -1,0 +1,4 @@
+# Keep old WordPress-style paths working in the static mirror.
+/wp-login.php            /404.html  302
+/wp-admin/*              /404.html  302
+/xmlrpc.php              /404.html  302

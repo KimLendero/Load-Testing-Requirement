@@ -1,0 +1,30 @@
+{
+  "name": "load-testing-clone",
+  "version": "1.0.0",
+  "description": "Static and WordPress clone of tacloban.gov.ph for a load-testing school project",
+  "main": "index.js",
+  "scripts": {
+    "crawl": "node scripts/crawl.js",
+    "build:mirror": "node scripts/build-mirror.js",
+    "build:wordpress": "node scripts/build-wordpress.js",
+    "build": "node scripts/build-mirror.js && node scripts/build-wordpress.js",
+    "serve": "node scripts/serve.js",
+    "footer": "node scripts/mirror-gov-footer.js",
+    "urls": "node scripts/collect-urls.js",
+    "assets": "node scripts/fetch-missing-assets.js && node scripts/fetch-css-assets.js && node scripts/fetch-root-assets.js",
+    "normalize": "node scripts/normalize-text.js"
+  },
+  "keywords": [
+    "load-testing",
+    "wordpress",
+    "cloudflare-workers",
+    "clone"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "playwright": "^1.66.0"
+  }
+}

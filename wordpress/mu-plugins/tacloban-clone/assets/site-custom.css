@@ -1,0 +1,425 @@
+
+			#main-nav {
+	box-shadow: none;
+}
+#agency-heading{
+	font-weight:normal;
+}
+#agency-name{
+	font-size:22px;
+}
+#agency-tagline{
+	font-weight:normal;
+}
+
+/*Menu bar*/
+.dropdown .menu-item a{
+	font-size: 11px !important;
+}
+/*Search*/
+.search-form{
+	position:relative;
+	top: 10px !important;
+}
+/* Accessibility Widget */
+.is-dropdown-submenu-parent .button{
+	position:relative;
+	top: 10px !important;
+}
+
+
+/* Date Time*/
+.textwidget #pst-container{
+	text-shadow:none;
+}
+
+/* Removes gradient on home */
+body.home .container-banner{
+	background: #021d49 !important;
+}
+
+/* set gradient on other pages */
+body:not(.home) .container-banner {
+	/*background: #021d49 !important;*/
+		background: linear-gradient(
+        180deg, 
+        #021d49 25%, 
+				#062657 68%, 
+				#0b3066 100%
+    ) !important;
+	height: 150px
+}
+
+.container-main {
+   background: linear-gradient(
+        0deg, 
+        rgba(44, 116, 179, 1) 2%, 
+        rgba(32, 82, 149, 1) 49%, 
+        rgba(20, 66, 114, 1) 82%, 
+        #0b3066 100%
+    );
+}
+
+.large-9 .columns .container-main row h1 .entry-title{
+/* 	background: #ffffff00 !important; */
+	align-content: bottom !important;
+}
+
+/*smart slider*/
+.n2-section-smartslider{
+	top:15px;
+}
+
+.large-3{
+	text-shadow:none;
+}
+
+h4 {
+	color: #ffffff;
+}
+
+/*Title Page Home*/
+.entry-title {
+	font-size: 28px;
+}
+/* .entry-header h2 .entry-title: hover {
+	color: #ffffff !important;
+} */
+
+.moretag{
+/* 	color:black !important; */
+	text-shadow:none;
+}
+.post.callout {
+	background: #21488700;
+	border:none;
+}
+
+/*Title Page*/
+.container-banner{
+	border: none;
+}
+
+/*MastHead logo*/
+#auxiliary{
+	border-bottom: none;
+}
+/*Home text content*/
+.entry-content p{
+	color: white !important;
+	text-shadow:none !important;
+}
+
+/*Ordinance content*/
+.entry-content{
+	color: white;
+}
+
+/*Notice of Award 2*/
+.entry-content .wp-block-list a{
+	color:white;
+}
+
+@media print
+{
+	@page{
+		margin-top: 0.5in;
+	}
+	.entry-content .wp-block-list a, p{
+		text-decoration:none !important;
+		color:black !important;
+	}
+    .entry-content .wp-block-list a::after
+    {
+ 			content: "";
+    }
+	#main-nav{
+		display:none;
+	}
+		
+    body {
+        margin-top: 60px; /* Adjust this value to match the height of your banner */
+    }
+
+    /* Ensure parent containers don't clip the fixed element */
+    .container-banner, .row {
+        overflow: visible !important;
+    }
+	#floating-icon{
+		display:none;
+	}
+}
+/* end media */
+
+/* footer */
+/* .row.columns.large-7.columns h4{
+	font-size: rem !important;
+} */
+
+/* Mobile View */
+#off-canvas-container {
+/* 	background-color: #021d49; */
+	box-shadow:none;
+}
+/* Awards panel-top1 */
+/* 1) remove global margins/padding and prevent horizontal scroll */
+html, body {
+  margin: 0 !important;
+  padding: 0 !important;
+	overflow:visible;
+/*   overflow-x: hidden;  */
+	/* avoid sideways scroll when using 100vw tricks */
+}
+
+/* Hides awards */
+body:not(.home) #panel-top-1 {
+	display: none !important;
+}
+
+/* 2) Make #panel-top full-bleed */
+#panel-top {
+  position: relative;
+  width: 100vw !important;
+  max-width: 100vw !important;
+  margin-left: calc(50% - 50vw) !important;  /* break out of centered containers */
+  margin-right: calc(50% - 50vw) !important;
+  left: 0 !important;
+  right: 0 !important;
+  padding: 0 !important;
+  /*background: #fff !important;*/
+  box-sizing: border-box;
+	background: linear-gradient(
+        180deg, 
+        #021d49 65%, 
+        #0b3066 100%
+    ) !important;
+}
+
+/* 3) Nuke padding/margins from common WP wrappers around the section */
+#panel-top .container,
+#panel-top .elementor-container,
+#panel-top .wp-block-group__inner-container {
+  padding: 0 !important;
+  margin: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+/* 4) If your theme boxes sections (Elementor/Astra/Divi/etc.), force edge-to-edge */
+.elementor-section.elementor-section-boxed > .elementor-container {
+  max-width: 100% !important;
+  padding: 0 !important;
+}
+
+/* 5) Typical theme shells that add side gutters — zero them when they contain #panel-top */
+.site, .site-content, .content-area, .entry-content, .wrap, .container {
+  /* don't globally break layout; only when #panel-top is inside */
+}
+.entry-content > #panel-top,
+.site-content > #panel-top,
+.wrap > #panel-top,
+.container > #panel-top {
+  margin-left: calc(50% - 50vw) !important;
+  margin-right: calc(50% - 50vw) !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* 6) Safety: make sure borders aren't faking a margin */
+#panel-top,
+#panel-top * {
+  border: 0 !important;
+	background-color: #ffffff00 !important;
+	top: 4px;
+} 
+
+#floating-icon {
+	position: fixed;
+	bottom: 70px;
+	right: 1px;
+	z-index: 9999;
+	cursor: pointer;
+	transition: transform 0.2s ease;
+}
+
+#floating-icon:hover {
+  transform: scale(1.1);
+}
+
+body {
+  background-color: #0A1E4C !important;
+}
+/* ---- Home Content----- */
+.post-box .flex-container .entry-header .entry-title{
+	font-size: 20px;
+}
+
+/* .post-box .flex-container .entry-header h2 .entry-title:hover{
+	color: #ffffff !important;
+} */
+
+.post-box .flex-container .entry-header .entry-meta .posted-on, .byline{
+	font-size: 12px;
+}
+
+.post-box .flex-container .entry-wrapper .entry-content{
+	font-size: 13px
+}
+
+.post-box .flex-container .entry-header .entry-meta span, .entry-content p{
+	color: lightgray !important;
+}
+
+.post-box article{
+	font-size: 12px;	
+}
+.line{
+	display:none;
+}
+
+/* Image border */
+.post-box article .flex-container  img {
+	border: none;
+}
+
+
+
+		
+
+    .container-main a,
+    .container-main a:active,
+    .container-main a:visited,
+    .anchor a,
+    .anchor a:active,
+    .anchor a:visited {
+        color:#ffffff !important;    }
+
+    .container-main a:focus,
+    .container-main a:hover,
+    .anchor a:focus,
+    .anchor a:hover {
+        color:#b3cde0 !important;    }
+
+    div .container-masthead {
+        background-color:#021d49;background-size: cover;background-position: center;    }
+
+    h1.logo a {
+        color:#ffffff;text-align:left;    }
+
+    /* For Enable and Disable image logo to be center or left position */
+    h1.logo {
+        color:#ffffff;text-align:left;    }
+
+    /* End for Enable and Disable image logo to be center or left position */
+    div.container-banner {
+        background-color:#ffffff;    }
+
+    .banner-content,
+    .orbit .orbit-bullets {
+        display: block;    }
+
+    #pst-container {
+        color:#ffffff;    }
+
+
+    /* Start For Subject of Approval
+    Start for custom menu color
+
+    This is start for custom menu, font, hover colors
+
+    Start for border menu color that shows dropdown menu you can add also for auxiliary  #aux-main .has-dropdown>a::after
+    This should have no background color
+    #main-nav .has-dropdown>a::after {
+            }
+
+    This is for menu nav colors
+    #main-nav {
+        This is for auxialliary and topbar to have custom colors
+            }
+
+    End for menu nav colors
+
+    This is for menu font colors in steady 
+    and add this code if want to reflect in auxiliary
+   
+    
+    #aux-main li:not(.has-form) a:not(.button),
+    #aux-main li.active:not(.has-form) a:not(.button)  
+   
+
+    #main-nav li:not(.has-form) a:not(.button),
+    #main-nav li.active:not(.has-form) a:not(.button) {
+            }
+
+    This is for color of submenus in main nav
+    #main-nav li:not(.has-form) a:not(.button) {
+            }
+
+    End for menu font colors in steady
+
+    #main-nav li.current-menu-item:not(.has-form),
+    #aux-main li.current-menu-item:not(.has-form) {
+            }
+
+    Button menu color on steady
+    #magnifier-button,
+    #accessibility-button {
+            }
+
+    Button menu color on hover
+    #magnifier-button:hover,
+    #accessibility-button:hover {
+            }
+
+    This is menu color for hover
+    #main-nav ul li:hover:not(.has-form)>a,
+    #main-nav .dropdown li:not(.has-form) a:not(.button):hover,
+    #main-nav .dropdown li:not(.has-form):hover>a:not(.button),
+    #aux-main ul li:hover:not(.has-form)>a,
+    #aux-main .dropdown li:not(.has-form) a:not(.button):hover,
+    #aux-main .dropdown li:not(.has-form):hover>a:not(.button) {
+            }
+
+    End for menu color for hover
+
+    #main-nav li.current-menu-item:not(.has-form) a:not(.button),
+    #aux-main li.current-menu-item:not(.has-form) a:not(.button),
+    #offCanvasRight li.current-menu-item:not(.has-form)>a:not(.button) {
+            }
+
+    End for Custom menu color
+    End for Subject of Approval Approval */
+
+    #panel-top {
+        background-color:#0caae8;    }
+
+    #panel-bottom {
+        background-color:#10eedb;    }
+
+    #sidebar-left .widget,
+    #sidebar-right .widget,
+    .callout.secondary {
+        border:0px solidborder-radius:0px ;    }
+
+    .container-main .entry-title a {
+            }
+
+    .container-banner .entry-title {
+            }
+
+    #footer {
+            }
+    
+/* ===== Tacloban clone additions ===== */
+.tacloban-awards { overflow: hidden; width: 100%; padding: 10px 0; }
+.tacloban-awards-track { display: flex; gap: 24px; width: max-content; animation: tacloban-marquee 30s linear infinite; }
+.tacloban-awards-track img { height: 110px; width: auto; flex: 0 0 auto; }
+.tacloban-awards:hover .tacloban-awards-track { animation-play-state: paused; }
+@keyframes tacloban-marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+#banner-section-1 img { width: 100%; height: auto; display: block; }
+#banner-section-1 { padding-top: 10px; }
+.home .entry-content img, .post-box img { max-width: 100%; height: auto; }
+#floating-icon { position: fixed; bottom: 70px; right: 1px; z-index: 9999; }
+.entry-content table { width: 100%; border-collapse: collapse; }
+.entry-content table th, .entry-content table td { border: 1px solid rgba(255,255,255,.25); padding: 8px; }
