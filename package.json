@@ -12,6 +12,7 @@
     "footer": "node scripts/mirror-gov-footer.js",
     "urls": "node scripts/collect-urls.js",
     "assets": "node scripts/fetch-missing-assets.js && node scripts/fetch-css-assets.js && node scripts/fetch-root-assets.js",
+    "restore:assets": "node scripts/restore-assets.js",
     "normalize": "node scripts/normalize-text.js"
   },
   "keywords": [
